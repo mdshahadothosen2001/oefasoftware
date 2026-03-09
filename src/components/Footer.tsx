@@ -87,6 +87,7 @@ const Footer = () => {
             <Link to="/" className="inline-flex items-center gap-1.5 mb-4">
               <span className="w-2 h-2 rounded-full gradient-bg" />
               <span className="font-heading text-2xl font-bold gradient-text">OEFA</span>
+              <span className="w-2 h-2 rounded-full" >Software</span>
             </Link>
             <p className="text-sm font-medium text-primary-foreground/70 mb-2">
               Building digital products that drive business growth.
@@ -144,7 +145,7 @@ const Footer = () => {
             <div className="flex flex-col gap-4 text-sm">
               <div className="flex items-start gap-3 text-primary-foreground/50">
                 <MapPin size={16} className="mt-0.5 shrink-0 text-accent" />
-                <span className="leading-relaxed">Level 8, Tech Tower, Business Bay, Dubai, UAE</span>
+                <span className="leading-relaxed">Level 8, Tech tower, Dhaka, Bangladesh</span>
               </div>
               <a href="mailto:hello@oefa.agency" className="flex items-center gap-3 text-primary-foreground/50 hover:text-primary-foreground transition-colors">
                 <Mail size={16} className="shrink-0 text-accent" />
@@ -198,7 +199,7 @@ const Footer = () => {
       <div className="border-t border-primary-foreground/5">
         <div className="container mx-auto max-w-7xl px-4 py-6 flex flex-col md:flex-row items-center justify-between gap-3 text-xs text-primary-foreground/30">
           <p>&copy; {new Date().getFullYear()} OEFA Agency. All rights reserved.</p>
-          <p>Made with <span className="text-red-400">❤️</span> in Dubai</p>
+          <p>Made with <span className="text-red-400">oefa S/W</span> in Bangladesh</p>
         </div>
       </div>
     </footer>

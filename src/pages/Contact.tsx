@@ -118,8 +118,8 @@ const Contact = () => {
                       <p className="font-heading font-semibold mb-1">Office Location</p>
                       <p className="text-sm text-muted-foreground leading-relaxed">
                         OEFA Agency HQ<br />
-                        Level 8, Tech Tower, Business Bay<br />
-                        Dubai, UAE 12345
+                        Level 8, Tech tower<br />
+                        Dhaka, Bangladesh
                       </p>
                     </div>
                   </div>
@@ -165,11 +165,18 @@ const Contact = () => {
                 </div>
               </FadeIn>
 
-              {/* Map placeholder */}
+              {/* Map - Dhaka, Bangladesh */}
               <FadeIn delay={0.1}>
-                <div className="aspect-[4/3] rounded-card overflow-hidden gradient-bg flex flex-col items-center justify-center gap-3">
-                  <MapPin size={32} className="text-accent-foreground/60" />
-                  <span className="text-accent-foreground/60 text-sm font-medium text-center px-4">Interactive Map — Dubai, UAE</span>
+                <div className="aspect-[4/3] rounded-card overflow-hidden">
+                  <iframe
+                    title="OEFA Office - Dhaka, Bangladesh"
+                    src="https://www.google.com/maps?q=23.8103,90.4125&z=14&output=embed"
+                    width="100%"
+                    height="100%"
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                    style={{ border: 0 }}
+                  />
                 </div>
               </FadeIn>
 
